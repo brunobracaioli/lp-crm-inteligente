@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@opentelemetry/api": "1.9.1",
-    "@upstash/qstash": "2.12.1",
+    "@upstash/qstash": "2.12.2",
     "@upstash/ratelimit": "2.2.0",
     "@upstash/redis": "1.40.0",
     "@vercel/functions": "3.10.4",
